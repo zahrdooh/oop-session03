@@ -1,4 +1,8 @@
-﻿namespace oop_session03
+﻿using System.Numerics;
+using System.Timers;
+using System.Xml.Linq;
+
+namespace oop_session03
 {
 
     public struct DeliveryAddress
@@ -792,6 +796,27 @@
             Console.WriteLine("Sealed Method Demonstration:");
 
             priorityShipment.GenerateCustomsReport();
+
+            #region part1
+            // q1 – Overloading, Overriding, and Binding
+            //a) What is the difference between Method Overloading and Method Overriding?
+            //-Overloading: Having multiple methods with the same name but different parameters in the same class.
+            //- Overriding: A child class provides a new implementation of a virtual method inherited from the parent class.
+            //b) What is the difference between Static Binding and Dynamic Binding?
+            //- Static Binding: The method call is resolved at compile time.
+            //- Dynamic Binding: The method call is resolved at runtime depending on the actual object type.
+            //Q2 – Sealed Classes and Methods
+            //a) What is the purpose of the sealed keyword when applied to a class?
+
+            //It prevents other classes from inheriting from that class.
+
+            //b) What is the difference between a sealed class and a sealed method?
+            //- Sealed class: Cannot be inherited.
+            //- Sealed method: Cannot be overridden by further derived classes.
+            //c) Can a sealed method be overridden? Why?
+
+            //No.Once a method is marked as sealed, further derived classes cannot override it.
+            #endregion
         }
     }
 }
